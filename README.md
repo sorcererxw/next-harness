@@ -8,6 +8,7 @@ A skill bundle for Next.js and full-stack projects.
 - repository optimization for agent workflows
 - runtime debugging
 - UI verification
+- page-performance auditing through Lighthouse
 - route and API inspection
 - database inspection
 - temporary dev pages and debug jobs
@@ -19,6 +20,7 @@ A skill bundle for Next.js and full-stack projects.
 - `next-harness-optimize`
 - `next-harness-debug-runtime`
 - `next-harness-debug-ui`
+- `next-harness-audit-performance`
 - `next-harness-debug-route`
 - `next-harness-debug-data`
 - `next-harness-dev-pages`
@@ -66,6 +68,7 @@ This repository is organized around one runtime entry point and a set of special
 
 - runtime and framework errors: Next.js MCP first
 - UI behavior and interaction: Playwright first
+- page performance and Core Web Vitals: Lighthouse first
 - routes and API handlers: `curl` first
 - database state and query validation: direct database access first
 
@@ -97,6 +100,7 @@ The exact command depends on the installer version in use.
     next-harness-optimize/
     next-harness-debug-runtime/
     next-harness-debug-ui/
+    next-harness-audit-performance/
     next-harness-debug-route/
     next-harness-debug-data/
     next-harness-dev-pages/

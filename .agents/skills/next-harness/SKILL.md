@@ -35,7 +35,7 @@ Do not use it when:
 
 - full project scaffolding
 - full repository optimization
-- the detailed SOP for runtime, UI, route, data, dev-pages, or dev-jobs work
+- the detailed SOP for runtime, UI, route, data, performance-audit, dev-pages, or dev-jobs work
 
 ## Detection Rules
 
@@ -54,6 +54,7 @@ Inspect the repository for:
 
 - runtime and framework failures: Next.js MCP first
 - UI behavior or rendering issues: Playwright first
+- page-performance audits: Lighthouse first
 - route and API issues: `curl` first
 - data and record issues: direct database access first
 
@@ -65,6 +66,7 @@ Inspect the repository for:
    - repository optimization
    - runtime debugging
    - UI debugging
+   - performance auditing
    - route or API debugging
    - data debugging
    - temporary dev page creation
@@ -78,6 +80,7 @@ Inspect the repository for:
 - existing repository without harness bootstrap: `next-harness-optimize`
 - Next.js runtime or build problems: `next-harness-debug-runtime`
 - visible UI or interaction problems: `next-harness-debug-ui`
+- Lighthouse, Core Web Vitals, or page-performance evaluation: `next-harness-audit-performance`
 - route handlers, HTTP contracts, API behavior: `next-harness-debug-route`
 - database state, migrations, records, query results: `next-harness-debug-data`
 - temporary human-review pages: `next-harness-dev-pages`

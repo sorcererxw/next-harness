@@ -65,6 +65,11 @@ elif [[ "$task_lc" == *"debug job"* || "$task_lc" == *"job endpoint"* || "$task_
   reason="task asks for a temporary controlled endpoint"
   primary_tool="dev_jobs_workspace"
   verification_path="call the generated endpoint through its documented request path"
+elif [[ "$task_lc" == *"lighthouse"* || "$task_lc" == *"core web vitals"* || "$task_lc" == *"web vitals"* || "$task_lc" == *"page speed"* || "$task_lc" == *"page-performance"* || "$task_lc" == *"performance audit"* || "$task_lc" == *"页面性能"* || "$task_lc" == *"性能评测"* || "$task_lc" == *"性能审计"* ]]; then
+  selected_skill="next-harness-audit-performance"
+  reason="task is dominated by page-performance evaluation"
+  primary_tool="lighthouse"
+  verification_path="re-run Lighthouse against the same page and compare the score and metric changes"
 elif [[ "$task_lc" == *"database"* || "$task_lc" == *"migration"* || "$task_lc" == *"record"* || "$task_lc" == *"query"* || "$task_lc" == *"schema"* || "$task_lc" == *"prisma"* || "$task_lc" == *"drizzle"* ]]; then
   selected_skill="next-harness-debug-data"
   reason="task is dominated by data or schema concerns"

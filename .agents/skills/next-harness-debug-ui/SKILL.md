@@ -28,6 +28,7 @@ Use it when:
 
 - framework runtime diagnosis as the primary path
 - route or API debugging as the primary path
+- score-based Lighthouse or Core Web Vitals auditing as the primary path
 
 ## Required Tool Order
 
@@ -42,6 +43,7 @@ Use it when:
 4. Make the smallest useful change.
 5. Re-run the same browser path.
 6. Create a `/dev/pages/*` page only when human review needs a stable temporary surface.
+7. Escalate to `next-harness-audit-performance` when the dominant question is page speed, Lighthouse scoring, or Core Web Vitals quality rather than visible interaction behavior.
 
 ## Script Entry Points
 
@@ -56,3 +58,4 @@ Use it when:
 
 - reasoning about UI without opening the browser
 - creating temporary review pages when the live route is sufficient
+- staying in UI debugging when the user is asking for quantitative performance evaluation
